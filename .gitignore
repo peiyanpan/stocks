@@ -1,0 +1,34 @@
+# --- 数据与日志 (你的核心需求) ---
+logs/
+result/
+
+# --- 股票列表数据 (可选，如果你希望每次都重新从网络获取) ---
+szse_stock.json
+
+# --- Python 自动生成的缓存 ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- 虚拟环境 ---
+venv/
+.venv/
+env/
+bin/
+lib/
+develop-eggs/
+dist/
+eggs/
+installed.cfg
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- 操作系统相关 ---
+.DS_Store
+Thumbs.db
